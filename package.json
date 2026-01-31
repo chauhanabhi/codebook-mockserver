@@ -1,0 +1,17 @@
+{
+  "name": "codebook-mock-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^4.22.1",
+    "json-server": "^0.17.4",
+    "json-server-auth": "^2.1.0"
+  }
+}
